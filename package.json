@@ -1,0 +1,1 @@
+{"name":"stellar-league","private":true,"license":"MIT","type":"module","scripts":{"start":"node server.js","test":"node --test","build":"esbuild scene.js --bundle --format=esm --minify --outfile=public/scene.js"},"engines":{"node":">=22"},"devDependencies":{"esbuild":"0.28.2","three":"0.187.0"}}

@@ -1,0 +1,19 @@
+.DS_Store
+node_modules/
+coverage/
+*.log
+*.zip
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.local.md
+
+# Local exports, duplicates of public/art and early design studies
+/artwork/
+/drafts/
+/*.png
+!/新版联机.png
+!/传说牌详情.png
+!/精灵图鉴.png
